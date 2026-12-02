@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 220" role="img" aria-labelledby="t"><title id="t">Abertura do peito com os braços ao lado do corpo</title><defs>
+  <linearGradient id="shirt" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#566d6d"/><stop offset="1" stop-color="#263c40"/></linearGradient>
+  <linearGradient id="skin" x1="0" x2="1" y1="0" y2="1"><stop stop-color="#c0c2ab"/><stop offset="1" stop-color="#73827b"/></linearGradient>
+  <pattern id="mesh" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M0 .2h8M.2 0v8" fill="none" stroke="#748482" stroke-opacity=".21" stroke-width=".65"/></pattern>
+  <marker id="move" markerUnits="userSpaceOnUse" viewBox="0 0 9 9" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="m1 1 6 3.5L1 8" fill="none" stroke="#f2aa77" stroke-width="1.35" stroke-linejoin="round"/></marker>
+</defs>
+<ellipse cx="124" cy="111" rx="92" ry="85" fill="url(#mesh)"/>
+<path d="M33 203h176" stroke="#879699" opacity=".35"/>
+<g fill="none" stroke="#82928f" stroke-linecap="round" stroke-linejoin="round">
+  <path d="m106 72 3 73m29-73-3 72M97 141h53m-45 4-4 55m40-55 5 55" stroke-width="3"/>
+  <path d="M102 73q20-4 39 0l-.7 16q-19-3-37 .6Z" fill="#293b3e" stroke-width="1"/>
+</g><g stroke="#bfc5b4" stroke-width="1.12" stroke-linecap="round" stroke-linejoin="round"><path d="M103 121q-4 12-4 19l-9 14q-3 4-2 12l2 28 9 .3 1-28 17-17 6-13 4 7 16 22 2 29 10-.5 1-31q0-4-3-9l-10-20-4-15Z" fill="#334a4e"/>
+  <path d="m90 192-4 5-5 2q-3 4 5 4h11q4-1 3-5l-1-5Zm54 .5-.5 6q0 4 6 4h11q5-1 1-4l-7-5Z" fill="#71817d"/>
+  <path d="m104 133 10 6m15-.2 10-4m-47 25 5 2m52-1.5 5-2" fill="none" opacity=".55"/><path d="M115 51l.2 9-5 6q11 7 22-.5l-5-5-.5-9" fill="url(#skin)"/>
+  <path d="M111 39q-1-15 10-16 12 0 12 13l-1.5 11q-2 9-9 10-8-.1-10-10l-1-5q-4-1-2-4Z" fill="url(#skin)"/>
+  <path d="M111 39q-3-12 3-16 3-3 8-3 13 .3 12 15-4-2-7-7-5 6-15 7Z" fill="#253032" />
+  <path d="m110 62-9 3q-6 2-9 9l-3 12 11 6 3 27-2 8q16 5 39-.2l-1-9 1-26 12-6-4-14q-2-6-11-8l-6-1q-9 6-20-.8Z" fill="url(#shirt)"/>
+  <path d="m90 85-6 15-15 15-9 3q-5 0-6 3 2 2 6 0l-6 3q-3 2 .4 3l10-2 8-5 21-14 8-15Z" fill="url(#skin)"/>
+  <path d="m151 85 6 15 15 15 9 3q5 0 6 3-2 2-6 0l6 3q3 2-.4 3l-10-2-8-5-21-14-8-15Z" fill="url(#skin)"/>
+  <path d="m105 68q14 8 29 0m-33 12 1 11m39-10-1 10m-32 27q11 4 24-1" fill="none" opacity=".5"/>
+</g><g stroke="#f2aa77" fill="none" stroke-linecap="round" stroke-width="1.7" marker-end="url(#move)">
+  <path d="M85 81q-13 2-21-8"/><path d="M156 81q13 2 21-8"/>
+</g></svg>

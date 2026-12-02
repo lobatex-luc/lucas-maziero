@@ -1,0 +1,24 @@
+<!doctype html><html lang="pt-BR"><head><meta charset="utf-8"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>Medição de visitas</title><script src="config.js"></script></head><body><script>
+"use strict";
+// Este documento só inicia se for aberto pelo fluxo de consentimento da página principal.
+if (window.parent !== window && window.frameElement?.id === "measurement") {
+  const {analytics, pixel} = window.SITE;
+  const cleanPage = new URL("./", location.href).href;
+  if (/^G-[A-Z0-9]+$/.test(analytics)) {
+    window.dataLayer = [];
+    function gtag(){ window.dataLayer.push(arguments); }
+    gtag("js", new Date());
+    gtag("config", analytics, {page_location:cleanPage, page_title:"Lucas Maziero | Quiropraxia",page_referrer:"",allow_google_signals:false,allow_ad_personalization_signals:false});
+    const script = document.createElement("script");
+    script.async = true;
+    script.src = "https://www.googletagmanager.com/gtag/js?id=" + encodeURIComponent(analytics);
+    document.head.append(script);
+  }
+  if (/^\d{8,20}$/.test(pixel)) {
+    const beacon = new Image(1, 1);
+    beacon.alt = "";
+    beacon.src = "https://www.facebook.com/tr/?" + new URLSearchParams({id:pixel,ev:"PageView",dl:cleanPage,noscript:"1"});
+    document.body.append(beacon);
+  }
+}
+</script></body></html>
